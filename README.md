@@ -4,6 +4,8 @@
 <p align="center">📍 Dhaka, Bangladesh</p>
 
 <p align="center">
+  <a href="https://esteyak-emon.vercel.app"><img src="https://img.shields.io/badge/Live%20Portfolio-esteyak--emon.vercel.app-00F5D4?style=for-the-badge&logo=vercel&logoColor=050816" alt="Live Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/esteyak-emon"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://github.com/esteyakemon-star/n8n-automation-portfolio"><img src="https://img.shields.io/badge/Portfolio-n8n%20Workflows-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n Portfolio"/></a>
   <a href="https://www.fiverr.com/esteyakemon"><img src="https://img.shields.io/badge/Hire%20me-Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white" alt="Fiverr"/></a>
 </p>
@@ -47,7 +49,13 @@ I'm a computer engineer with a **B.Sc. in Data Science** who designs and builds 
   <img src="https://img.shields.io/badge/Bitrix24-2FC6F6?style=flat-square&logoColor=white" alt="Bitrix24"/>
 </p>
 
-## Featured project
+## Featured projects
+
+### [3D AI & Automation Portfolio](https://github.com/esteyakemon-star/emon-ai-portfolio) · [Live demo](https://esteyak-emon.vercel.app)
+Interactive WebGL portfolio built with **React 19, TypeScript, Three.js (react-three-fiber) and Tailwind CSS**:
+- 3D neural-network hero with adaptive performance for mobile
+- Interactive n8n pipeline canvas — click any node to see the APIs and sample JSON payloads
+- Flagship systems showcase with architecture modals and a printable resume
 
 ### [n8n Automation Portfolio](https://github.com/esteyakemon-star/n8n-automation-portfolio)
 Ready-to-import n8n workflows from real projects:
@@ -64,4 +72,4 @@ Ready-to-import n8n workflows from real projects:
 ## Let's connect
 
 Open to **automation projects** and **remote AI & automation roles**.
-Reach me on [Fiverr](https://www.fiverr.com/esteyakemon) or open an issue on any of my repositories.
+Visit my [live portfolio](https://esteyak-emon.vercel.app), connect on [LinkedIn](https://www.linkedin.com/in/esteyak-emon), or reach me on [Fiverr](https://www.fiverr.com/esteyakemon).
