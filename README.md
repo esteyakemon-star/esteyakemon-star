@@ -51,8 +51,8 @@ I'm a computer engineer with a **B.Sc. in Data Science** who designs and builds 
 
 ### [n8n Automation Portfolio](https://github.com/esteyakemon-star/n8n-automation-portfolio)
 Ready-to-import n8n workflows from real projects:
-- **Lead generation** — form → Google Sheets, Google Form → Telegram alerts, Telegram message alerts, daily reminders
-- **Facebook page automations** — automated content upload workflows for business pages
+- **Lead generation** — form → Google Sheets, Google Form → Telegram alerts, RSS → Telegram alerts, daily reminders
+- **AI Messenger chatbots** — AI agents that reply to Facebook page customers using Google Sheets data and conversation memory (Gemini, Alibaba Cloud)
 
 ## How I work
 
